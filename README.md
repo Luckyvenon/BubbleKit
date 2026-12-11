@@ -15,6 +15,10 @@ Plugin de tradução de mangás para PhotoSuite, com detecção de balões, OCR,
 <!-- Configurações -->
 <img width="2229" height="1334" alt="Captura de tela 2026-12-04 131657" src="https://github.com/user-attachments/assets/bd1faa4e-7fc0-4142-a929-feefcd30b12a" />
 
+## inpaint test
+
+<img width="813" height="593" alt="v2_screen_overlay" src="https://github.com/user-attachments/assets/90e9b61c-0cc3-4e08-80f0-d912393f97e6" />
+
 ## Features
 
 - Detecção automática de balões.
